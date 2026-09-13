@@ -1,0 +1,5 @@
+/auth/*  http://43.205.148.72:3000/auth/:splat  200
+/dev/*  http://43.205.148.72:3000/dev/:splat  200
+/logs/*  http://43.205.148.72:3000/logs/:splat  200
+/logs  http://43.205.148.72:3000/logs  200
+/gateway/*  http://43.205.148.72:3000/gateway/:splat  200
