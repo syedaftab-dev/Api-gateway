@@ -36,3 +36,4 @@ services:
         fromService:
           name: api-gateway-backend
           property: envUrl
+# render.yaml
